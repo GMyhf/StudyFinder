@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-12-30T14:35:36.375191+00:00",
+  "fresh_directory": true,
+  "fresh_python_install": false,
+  "test_ok": true,
+  "test_summary": "limit_and_persistence) ... ok\ntest_preview_centers_on_late_hit (test_workspace.WorkspaceTests.test_preview_centers_on_late_hit) ... ok\ntest_preview_escapes_html_and_regex (test_workspace.WorkspaceTests.test_preview_escapes_html_and_regex) ... ok\ntest_task_edit_preserves_done_and_rejects_invalid_changes (test_workspace.WorkspaceTests.test_task_edit_preserves_done_and_rejects_invalid_changes) ... ok\n\n----------------------------------------------------------------------\nRan 29 tests in 7.131s\n\nOK\n",
+  "exe_exit_code": 0,
+  "exe_check": {
+    "ok": true,
+    "runtime": {
+      "python": "D:\\anaconda\\python.exe",
+      "version": "3.13.9",
+      "streamlit": "1.51.0",
+      "pandas": "2.3.3"
+    },
+    "url": "http://127.0.0.1:52110",
+    "health": "HTTP 200 / ok",
+    "child_stopped": true
+  }
+}

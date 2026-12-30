@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+data/
+*.pyc
+.streamlit/secrets.toml
+
+build/
+dist/
+release/
+*.exe
+*.log
+launcher-runtime.local.json
+.venv/
+
+.env
+.env.*
+!.env.example
