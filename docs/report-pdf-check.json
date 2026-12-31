@@ -1,0 +1,15 @@
+{
+  "pages": 16,
+  "embedded_screenshots": 6,
+  "image_pages": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "text_characters": 11124,
+  "out_of_bounds_text": [],
+  "software_commit_verified": true
+}

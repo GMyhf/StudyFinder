@@ -15,3 +15,7 @@ launcher-runtime.local.json
 .env
 .env.*
 !.env.example
+
+/tmp/
+
+/output/

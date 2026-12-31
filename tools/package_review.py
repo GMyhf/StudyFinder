@@ -2,7 +2,7 @@
 import zipfile
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("app.py", "launcher.pyw", "StudyFinder.exe", "README.md", ".gitignore", "requirements.txt", "requirements-pdf.txt", "start.bat", ".streamlit/config.toml")
+FILES = ("app.py", "launcher.pyw", "StudyFinder.exe", "README.md", ".gitignore", "requirements.txt", "requirements-pdf.txt", "requirements-report.txt", "start.bat", ".streamlit/config.toml")
 DIRECTORIES = ("assets", "core", "docs", "examples", "tests", "tools")
 def create_archive():
     output = ROOT / "release/StudyFinder-review.zip"
@@ -14,6 +14,6 @@ def create_archive():
         for path in sorted(paths):
             archive.write(path, Path("StudyFinder") / path.relative_to(ROOT))
     print(output)
-    print("Review archive only. Complete personal fields, screenshots, repository and final commit before submitting.")
+    print("Project review archive. Fill name and faculty, review the report, and rebuild the PDF before course submission.")
 if __name__ == "__main__":
     create_archive()

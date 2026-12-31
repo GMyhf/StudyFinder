@@ -1,0 +1,123 @@
+{
+  "software_commit": "ae860aade783abf02851ae4277cc94622eebdef2",
+  "capture_date": "2026-12-30",
+  "data_scope": "independent examples-only report-demo database",
+  "indexed_files": 2,
+  "chunks": 6,
+  "bookmarks_after_restart": 1,
+  "tasks_after_restart": 1,
+  "task_minutes_after_restart": [
+    90
+  ],
+  "restart_data_equal": true,
+  "links_checked": 2,
+  "link_issues": [
+    {
+      "文件": "graph.md",
+      "行": 12,
+      "链接": "missing.png",
+      "问题": "本地目标不存在"
+    }
+  ],
+  "duplicate_groups": 1,
+  "duplicate_group_sizes": [
+    2
+  ],
+  "duplicate_errors": [],
+  "csv_rows": {
+    "input": 5,
+    "default": 4,
+    "drop_all_empty": 3
+  },
+  "plan": [
+    {
+      "日期": "2026-12-30",
+      "任务": "复习 Dijkstra 并手写实现",
+      "分钟": 60,
+      "超出截止日": false,
+      "任务编号": 1
+    },
+    {
+      "日期": "2026-12-31",
+      "任务": "复习 Dijkstra 并手写实现",
+      "分钟": 30,
+      "超出截止日": false,
+      "任务编号": 1
+    }
+  ],
+  "unplanned": [],
+  "screenshots": [
+    {
+      "file": "01-index.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "02-search.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "03-task-editor.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "04-bookmarks.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "05-plan.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "06-links.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "07-csv-default.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "08-csv-clean.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "09-guide.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "10-duplicates.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "11-restart-bookmarks.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    },
+    {
+      "file": "12-restart-tasks.jpg",
+      "format": "JPEG",
+      "width": 988,
+      "height": 821
+    }
+  ]
+}

@@ -126,7 +126,7 @@ python -m unittest discover -s tests -v
 
 ## 课程提交准备
 
-运行并审查项目后，补齐姓名、院系、本人设计与验证过程、实际截图、仓库链接和最终 commit。按课程要求生成 PDF 并附上原始文档。当前 README 描述的是软件成果，课程提交材料仍需结合本人实际使用填写。
+已生成包含真实运行截图的报告草稿，除姓名、院系外已填写。报告区分提交者的需求与反馈工作、Codex 的实现与验证工作，并注明软件版本和未完成的验证。提交者应审阅内容，填写两项个人信息，再重新生成 PDF。
 
 
 ## 界面更新
@@ -147,6 +147,23 @@ python -m unittest discover -s tests -v
 
 按课程 assignmentP.md，Canvas 需上传 PDF 主文档、对应原始文档，并在报告注明可访问仓库与最终 commit / tag。无需强制提供公网部署或 EXE。
 
-- [提交清单](docs/submission-checklist.md)：目前还缺什么、Canvas 上传内容与演示顺序。
-- [报告草稿](docs/submission-report.md)：已整理背景、架构、核心算法、验证和 AI 声明；个人字段、本人工作、截图与仓库信息待本人补齐。
-- 生成可供检查的压缩包：python tools/package_review.py。压缩包采用白名单收集源码、文档、示例和可选启动器，不包含个人 data、日志、虚拟环境与本机解释器配置。它是 review 包，不能替代补齐信息后的最终提交。
+- [提交清单](docs/submission-checklist.md)：当前完成情况、Canvas 上传内容与演示顺序。
+- [报告 PDF](docs/StudyFinder-report-draft.pdf) 与 [原始 Markdown](docs/submission-report.md)：已整理背景、架构、核心算法、29 项测试、实际演示、协作声明与来源，仅姓名和院系留空。
+- [原始运行截图](docs/screenshots/) 共 12 张，正文选择 6 张；[演示核验结果](docs/report-verification.json) 记录了重启比较、行数及任务分配。
+- 生成可供检查的压缩包：python tools/package_review.py。压缩包采用白名单收集源码、文档、示例和可选启动器，不包含个人 data、日志、虚拟环境与本机解释器配置。它是项目 review 包；Canvas 仍需上传填写个人信息后的报告 PDF 与原始文档。
+
+
+## 报告预览与生成
+
+以下为本项目实际运行截图，使用独立示例数据库，不包含个人笔记。
+
+![资料检索实际运行](docs/screenshots/02-search.jpg)
+
+在 Windows 上填写 docs/submission-report.md 中的姓名和院系后，安装报告依赖并重新生成：
+
+```powershell
+python -m pip install -r requirements-report.txt
+python tools/build_report.py
+```
+
+生成器使用 Windows 等线字体，输出 output/pdf/StudyFinder-report-draft.pdf，同时更新 docs/StudyFinder-report-draft.pdf。报告依赖独立于业务依赖；运行应用无需安装 ReportLab。截图对应软件提交 ae860aa，后续报告与交付说明更新不改变该软件版本。
